@@ -1,0 +1,15 @@
+dlops
+project that full-fill every requerment of an corporate
+
+steps
+1.first we make an package(A package is just a folder with __init__.py that lets Python treat it as importable code[Looks like a real library, not loose files].) by uv init .
+
+2.creating an vertual environment by [uv venv] and then activate it by .venv\Scripts\activate
+
+3.we are going to requir a lots of file in this project so we make an file as [template] where we are going to mention all our directories( when we run it all file and folder will be auto const.)
+   --> in it : import operating system
+   --> src > cnnClassifier > constants > init.py data add
+   --> src > cnnClassifier > init.py data add
+   --> main.py > log testing
+
+
