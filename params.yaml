@@ -1,0 +1,9 @@
+# 4.5
+AUGMENTATION: True
+IMAGE_SIZE: [224, 224, 3] # as per VGG 16 model
+BATCH_SIZE: 16
+INCLUDE_TOP: False
+EPOCHS: 1 # Only one as our hardware is running on CPU
+CLASSES: 2
+WEIGHTS: imagenet
+LEARNING_RATE: 0.01

@@ -1,1 +1,34 @@
 [2026-05-04 21:21:33,183: INFO: main: welcome to ml batch-p logs]
+[2026-05-11 17:40:32,879: INFO: main: welcome to ml batch-p logs]
+[2026-05-11 19:47:45,750: INFO: main: welcome to ml batch-p logs]
+[2026-05-11 19:48:29,932: INFO: common: YAML file config\config.yaml loaded successfully]
+[2026-05-11 19:48:29,940: INFO: common: YAML file params.yaml loaded successfully]
+[2026-05-11 19:48:29,946: INFO: common: created directory at: artifacts]
+[2026-05-11 19:48:29,949: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-05-11 19:48:32,906: INFO: 4252546026: artifacts/data_ingestion/data.zip download! with following info: 
+Connection: close
+Content-Length: 11616915
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "adf745abc03891fe493c3be264ec012691fe3fa21d861f35a27edbe6d86a76b1"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: D498:2D1ADD:E894D6:1165752:6A01E536
+Accept-Ranges: bytes
+Date: Mon, 11 May 2026 14:18:32 GMT
+Via: 1.1 varnish
+X-Served-By: cache-del-vibw2260021-DEL
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1778509111.599716,VS0,VE1401
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: e3d039233720a762b88acbe1876fc2ef49013b6f
+Expires: Mon, 11 May 2026 14:23:32 GMT
+Source-Age: 1
+
+]

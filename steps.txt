@@ -11,5 +11,23 @@ steps
    --> src > cnnClassifier > constants > init.py data add
    --> src > cnnClassifier > init.py data add
    --> main.py > log testing
+   [
+    (dlops) PS C:\Users\varun\Desktop\dlops> git init
+    (dlops) PS C:\Users\varun\Desktop\dlops> git add . 
+    (dlops) PS C:\Users\varun\Desktop\dlops> git commit -m "added"
+    (dlops) PS C:\Users\varun\Desktop\dlops> git config --global user.name "Varun-Kumar225" 
+    (dlops) PS C:\Users\varun\Desktop\dlops> git config --global user.email "varunkumarmitcse@gmail.com"
+    (dlops) PS C:\Users\varun\Desktop\dlops> git commit -m "added" 
+    (dlops) PS C:\Users\varun\Desktop\dlops> git branch -M main
+    (dlops) PS C:\Users\varun\Desktop\dlops> git remote add origin https://github.com/Varun-Kumar225/dlops_ba_p.git
+    (dlops) PS C:\Users\varun\Desktop\dlops> git push -u origin main]
 
+4.How to load the data
+  --> commom.py in utils in src for yaml file read and create directories
+  --> requirments :  uv add -r requirments.txt
+  --> config > config.yamal (update script)
+  --> src > config > config.yamal
+  --> params.yaml (As data ingestion will work on basis of both config and parameter)
 
+5.research > data_ingestion.ipynb
+  --> git add.
